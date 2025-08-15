@@ -1,8 +1,6 @@
 # AD-Homelab-Setup
 Post on how to setup a self-hosted Active Directory set to practice attack vectors in a safe environment.
 
-Below is a cleaned-up and expanded draft. I kept your voice, fixed the typos, and filled in the gaps. I also added consistent image placeholders — keep your filenames or change them later.
-
 ---
 
 **How to create an Active Directory homelab (locally hosted)**
